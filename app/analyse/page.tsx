@@ -24,7 +24,7 @@ export default function AnalysePage() {
   const [chatLoading, setChatLoading] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
-  const BASE_URL = 'https://fastapi-backend-668165738755.europe-west1.run.app/'; // Target FastAPI Backend Address
+  const BASE_URL = 'https://myimage-668165738755.europe-west1.run.app/'; // Target FastAPI Backend Address
 
   // --- UPLOAD HANDLERS ---
   const handleDrag = (e: React.DragEvent) => {
